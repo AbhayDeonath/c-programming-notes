@@ -8,3 +8,4 @@ and revise important concepts whenever needed.
 ## Notes
 
 - [Fibonacci Series](notes/fibonacci-series.md)
+- [Largest Number in an Array](notes/largest-number-in-array.md)
