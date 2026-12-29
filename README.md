@@ -7,6 +7,11 @@ and revise important concepts whenever needed.
 
 ## Notes
 
-- [Fibonacci Series](notes/fibonacci-series.md)
-- [Largest Number in an Array](notes/largest-number-in-array.md)
-- [Factors of a Number](notes/factors-of-a-number.md)
+### Loops
+- [Fibonacci Series](notes/loops/fibonacci-series.md)
+
+### Arrays
+- [Largest Number in an Array](notes/arrays/largest-number-in-array.md)
+
+### Number Theory
+- [Factors of a Number](notes/number-theory/factors-of-a-number.md)
