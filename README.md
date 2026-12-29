@@ -9,3 +9,4 @@ and revise important concepts whenever needed.
 
 - [Fibonacci Series](notes/fibonacci-series.md)
 - [Largest Number in an Array](notes/largest-number-in-array.md)
+- [Factors of a Number](notes/factors-of-a-number.md)
