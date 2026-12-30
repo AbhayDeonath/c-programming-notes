@@ -13,6 +13,7 @@ and revise important concepts whenever needed.
 ### Arrays
 - [Largest Number in an Array](notes/arrays/largest-number-in-array.md)
 - [Input and Print a Matrix](notes/arrays/2d-arrays/input-and-print-matrix.md)
+- [Transpose of a Matrix](notes/arrays/2d-arrays/transpose-of-a-matrix.md)
 
 ### Number Theory
 - [Factors of a Number](notes/number-theory/factors-of-a-number.md)
