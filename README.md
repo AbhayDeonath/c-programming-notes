@@ -15,3 +15,5 @@ and revise important concepts whenever needed.
 
 ### Number Theory
 - [Factors of a Number](notes/number-theory/factors-of-a-number.md)
+- [Reverse a Number](notes/number-theory/reverse-a-number.md)
+- [Palindrome Number](notes/number-theory/palindrome-number.md)
